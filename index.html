@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>My Basic Website</title>
+        <link rel="icon" type="image/x-icon" href="images/logo.jpg">
+        <link rel="stylesheet" href="index.css"/>
+    </head>
+    <body>
+        <header>
+            <div>
+            <label>My Website</label>
+            <span>Welcome to My Basic Website</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a onclick="navigatesection('s1')">Home</a></li>
+                    <li><a onclick="navigatesection('s2')">About</a></li>
+                    <li><a onclick="navigatesection('s3')">Service</a></li>
+                    <li><a onclick="navigatesection('s4')">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section id="s1">
+            <div><h2>Home Page</h2></div>
+        </section>
+        <section id="s2">
+            <div><h2>About Page</h2></div>
+        </section>
+        <section id="s3">
+            <div><h2>Services Page</h2></div>
+        </section>
+        <section id="s4">
+            <div><h2>Contact Page</h2></div>
+        </section>
+        <footer>Copyright @ 2025, All rights reserved.</footer>
+
+    </body>
+    <script>
+        function navigatesection(id)
+        {
+            //alert(id);
+            document.getElementById(id).scrollIntoView({behavior:"smooth"});
+        }
+    </script>
+</html>
